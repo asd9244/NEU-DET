@@ -1,0 +1,17 @@
+# ===== 데이터셋 (용량 큼 / NEU-DET 원본은 별도 제공) =====
+dataset/
+
+# ===== 학습 가중치 (.pt, 재학습으로 다시 생성됨) =====
+*.pt
+# (참고) 데모를 GitHub에서 바로 돌리게 하려면 최종 모델 하나만 살리면 됨:
+# !experiments/yolov8s_50_320/weights/best.pt
+
+# ===== ultralytics 샘플 이미지 =====
+bus.jpg
+
+# ===== 파이썬 / OS 부산물 =====
+__pycache__/
+*.pyc
+*.cache
+.DS_Store
+Thumbs.db
