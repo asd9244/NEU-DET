@@ -2,5 +2,6 @@
 
 | 이름 | 역할 | 연락처 |
 |------|------|--------|
-| 팀원 A | BE | a@example.com |
-| 팀원 B | FE | b@example.com |
+| 팀원 A | 백엔드 | a@example.com |
+| 팀원 C | 디자인 | c@example.com |
+| 팀원 B | 프론트엔드 | b@example.com |
